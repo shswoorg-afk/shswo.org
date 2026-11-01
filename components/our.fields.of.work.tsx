@@ -8,7 +8,7 @@ const OurFieldofWorks = () => {
           Our Fields of Work <MdEvent size={15} />
         </p>
       </div>
-      <div className="min-w-full flex md:justify-center xl:justify-center overflow-x-auto gap-x-3 p-3 xl:text-xl text-sm md:text-xl mt-5">
+      <div className="min-w-full flex md:justify-center xl:justify-center overflow-x-auto gap-x-3 text-center p-3 xl:text-xl text-sm md:text-xl mt-5">
         <div className="flex gap-x-2 items-center justify-center flex-col font-black">
           <div className="bg-blue-200 rounded-lg p-5">
             <MdSupport size={25}/>
