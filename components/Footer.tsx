@@ -41,9 +41,6 @@ const Footer = () => {
 
                     <p className="text-xs flex gap-x-2 items-center justify-center">
                         Developed by SHSWO Web Development Team
-                        <a href="https://github.com/lilmoficodes" target="_blank" className="bg-neutral-300 rounded-full p-0.5">
-                            <PiGithubLogoFill color="#24292E" size={20} />
-                        </a>
                     </p>
                 </div>
 
