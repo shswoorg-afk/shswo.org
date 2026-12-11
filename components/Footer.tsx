@@ -22,10 +22,8 @@ const Footer = () => {
                 </div>
                 <div>
                     <p className="text-sm text-center mt-5">&copy; {new Date().getFullYear()} SHSWO. All Rights Reserved.</p>
-                    <p className="text-xs text-center">Powered by NorthEast Digital Lab</p>
-                    <p className="text-xs flex gap-x-2 items-center justify-center">Developed by Mafjiur Ali.
-                        <a href="https://github.com/lilmoficodes" target="_blank" className="bg-neutral-300 rounded-full p-0.5">
-                            <PiGithubLogoFill color="#24292E" size={20} />
+                    <p className="text-xs text-center">Powered by Saving Humanity Social Work Organization
+                    <p className="text-xs flex gap-x-2 items-center justify-center">Developed by Samim Ahmed.
                         </a>
                     </p>
                 </div>
